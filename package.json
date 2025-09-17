@@ -1,0 +1,22 @@
+{
+  "name": "js-keywords",
+  "version": "1.0.0",
+  "description": "A utility package that provides an up-to-date list of JavaScript reserved keywords and literals. Useful for code analysis, linters, and educational tools.",
+  "keywords": [
+    "js",
+    "javascript",
+    "keywords",
+    "keyword"
+  ],
+  "license": "ISC",
+  "repository": {
+    "url": "",
+    "type": "git"
+  },
+  "author": "Paritosh Chaudhari",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  }
+}
