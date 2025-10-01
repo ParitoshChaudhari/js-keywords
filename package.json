@@ -9,9 +9,13 @@
     "keyword"
   ],
   "license": "ISC",
+  "homepage": "https://github.com/ParitoshChaudhari/js-keywords#readme",
   "repository": {
-    "url": "",
+    "url": "git+https://github.com/ParitoshChaudhari/js-keywords.git",
     "type": "git"
+  },
+  "bugs": {
+    "url": "https://github.com/ParitoshChaudhari/js-keywords/issues"
   },
   "author": "Paritosh Chaudhari",
   "type": "commonjs",
